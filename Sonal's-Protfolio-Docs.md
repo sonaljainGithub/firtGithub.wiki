@@ -36,7 +36,7 @@
 
 <div align="left">
       <a href=" https://www.youtube.com/watch?v=Z-vZuBX0Cmk ">
-         <img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
+         <img src="https://www.instructionalsolutions.com/hs-fs/hubfs…9&height=612&name=what-is-technical-writing-1.jpg" style="width:100%;">
       </a>
 </div>
 
