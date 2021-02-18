@@ -1,13 +1,12 @@
 # Table of Content
-[Welcome ](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#welcome-to-the-firtgithub-wiki)
+1.[Welcome ](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#welcome-to-the-firtgithub-wiki)
 
-[Preferences](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#references)
+2.[Preferences](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#references)
 
-[Creating a Table](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#creating-a-table)
+3.[Creating a Table](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#creating-a-table)
 
 
-[Inserting Images](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#inserting-image)
-
+4.[Inserting Images](https://github.com/sonaljainGithub/firtGithub/wiki/Sonal%27s-Protfolio-Docs/_edit#inserting-image)
 
 
 
@@ -24,22 +23,23 @@
 
 
 # Inserting image
-
-
+![Hope and Victory](https://github.com/sonaljainGithub/firtGithub/blob/main/2021%20Hope%20n%20Victory.png?raw=true)
 
 # Inserting Link
 [Calender](https://calendar.google.com/calendar/u/0/r/month)
 
 [jsonal@hotmail.com](mailto:jsonal@hotmail.com)
 
+
+# Inserting Video 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Z-vZuBX0Cmk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+
 <div align="left">
-
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-
+      <a href=" https://www.youtube.com/watch?v=Z-vZuBX0Cmk ">
          <img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
-
       </a>
-
 </div>
 
 
