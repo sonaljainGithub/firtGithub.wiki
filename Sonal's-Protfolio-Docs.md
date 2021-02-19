@@ -42,3 +42,13 @@
 
 
 
+How to sum up numbers using calculator:
+1. open the calculator
+2. press the ON button to turn it on
+3. Press the keys to enter the first number - for e.g. if the number is 14 press 1 and 4
+   The number entered will be displayed
+4. Then press plus sign [+]
+5. Then enter the next number as in Step 3
+6. Repeat steps 4 and 5 for all numbers 
+7. When all the numbers are entered press the Equal-to key [=].
+8 This will display the answer on the screen.
